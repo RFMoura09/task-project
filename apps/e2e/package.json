@@ -1,0 +1,6 @@
+{
+    "name": "e2e",
+    "scripts": {
+        "dev": "poetry run pytest"
+    }
+}
